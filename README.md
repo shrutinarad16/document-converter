@@ -120,6 +120,13 @@ File saved at: D:\...\downloads\UUID_abcd.txt
 ```
 
 ---
+## Curl 
+```
+curl --location 'http://localhost:4040/document/convert' \
+--header 'Content-Type: application/json' \
+--form 'file=@"/C:/Users/shruti.narad/Downloads/abcd.txt"'
+```
+
 
 ## How to Run
 
