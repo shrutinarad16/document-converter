@@ -1,0 +1,54 @@
+2026-04-01 12:52:20 - Starting DocumentConverterApplicationTests using Java 17.0.12 with PID 23596 (started by shruti.narad in D:\EclipseEE\WorkSpace\document-converter)
+2026-04-01 12:52:20 - No active profile set, falling back to 1 default profile: "default"
+2026-04-01 12:52:22 - Started DocumentConverterApplicationTests in 2.51 seconds (process running for 4.911)
+2026-04-01 12:53:23 - Starting DocumentConverterApplication using Java 17.0.12 with PID 4064 (D:\EclipseEE\WorkSpace\document-converter\target\classes started by shruti.narad in D:\EclipseEE\WorkSpace\document-converter)
+2026-04-01 12:53:23 - No active profile set, falling back to 1 default profile: "default"
+2026-04-01 12:53:23 - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-01 12:53:23 - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-01 12:53:24 - Tomcat initialized with port 4040 (http)
+2026-04-01 12:53:24 - Initializing ProtocolHandler ["http-nio-4040"]
+2026-04-01 12:53:24 - Starting service [Tomcat]
+2026-04-01 12:53:24 - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-01 12:53:24 - Root WebApplicationContext: initialization completed in 845 ms
+2026-04-01 12:53:24 - Starting ProtocolHandler ["http-nio-4040"]
+2026-04-01 12:53:24 - Tomcat started on port 4040 (http) with context path '/'
+2026-04-01 12:53:24 - Started DocumentConverterApplication in 1.712 seconds (process running for 2.582)
+2026-04-01 12:56:37 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-01 12:56:37 - Initializing Servlet 'dispatcherServlet'
+2026-04-01 12:56:37 - Completed initialization in 2 ms
+2026-04-01 12:56:37 - Received file: abcd.txt
+2026-04-01 12:56:37 - File converted to Base64
+2026-04-01 12:56:37 - Base64 converted back to Stream
+2026-04-01 12:56:37 - File saved at: D:\EclipseEE\WorkSpace\document-converter/downloads/abcd.txt
+2026-04-01 12:57:41 - Application shutdown requested.
+2026-04-01 12:57:41 - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-01 12:57:41 - Pausing ProtocolHandler ["http-nio-4040"]
+2026-04-01 12:57:42 - Graceful shutdown complete
+2026-04-01 12:57:42 - Stopping ProtocolHandler ["http-nio-4040"]
+2026-04-01 13:07:34 - Starting DocumentConverterApplicationTests using Java 17.0.12 with PID 30700 (started by shruti.narad in D:\EclipseEE\WorkSpace\document-converter)
+2026-04-01 13:07:34 - No active profile set, falling back to 1 default profile: "default"
+2026-04-01 13:07:36 - Started DocumentConverterApplicationTests in 2.938 seconds (process running for 4.521)
+2026-04-01 13:10:29 - Starting DocumentConverterApplication using Java 17.0.12 with PID 30688 (D:\EclipseEE\WorkSpace\document-converter\target\classes started by shruti.narad in D:\EclipseEE\WorkSpace\document-converter)
+2026-04-01 13:10:29 - No active profile set, falling back to 1 default profile: "default"
+2026-04-01 13:10:29 - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-01 13:10:29 - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-01 13:10:30 - Tomcat initialized with port 4040 (http)
+2026-04-01 13:10:30 - Initializing ProtocolHandler ["http-nio-4040"]
+2026-04-01 13:10:30 - Starting service [Tomcat]
+2026-04-01 13:10:30 - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-04-01 13:10:30 - Initializing Spring embedded WebApplicationContext
+2026-04-01 13:10:30 - Root WebApplicationContext: initialization completed in 1192 ms
+2026-04-01 13:10:30 - LiveReload server is running on port 35729
+2026-04-01 13:10:30 - Starting ProtocolHandler ["http-nio-4040"]
+2026-04-01 13:10:30 - Tomcat started on port 4040 (http) with context path ''
+2026-04-01 13:10:30 - Started DocumentConverterApplication in 2.497 seconds (process running for 3.77)
+2026-04-01 13:10:39 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-01 13:10:39 - Initializing Servlet 'dispatcherServlet'
+2026-04-01 13:10:39 - Completed initialization in 0 ms
+2026-04-01 13:10:50 - Processing file: abcd.txt
+2026-04-01 13:11:12 - Converted to Base64
+2026-04-01 13:11:24 - Converted Base64 → InputStream
+2026-04-01 13:12:22 - File saved at: D:\EclipseEE\WorkSpace\document-converter\downloads\1775029256308_abcd.txt
+2026-04-01 13:22:52 - Starting DocumentConverterApplicationTests using Java 17.0.12 with PID 20972 (started by shruti.narad in D:\EclipseEE\WorkSpace\document-converter)
+2026-04-01 13:22:52 - No active profile set, falling back to 1 default profile: "default"
+2026-04-01 13:22:55 - Started DocumentConverterApplicationTests in 3.847 seconds (process running for 5.345)
